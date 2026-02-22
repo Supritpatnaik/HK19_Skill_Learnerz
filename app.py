@@ -1,4 +1,4 @@
-print("🔥 Flask app script started")
+print("Flask app starting...")
 from flask import Flask
 from flask_cors import CORS
 from api.routes import register_routes
